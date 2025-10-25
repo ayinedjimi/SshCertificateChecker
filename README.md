@@ -71,6 +71,18 @@ cl.exe /EHsc /W4 /O2 /D UNICODE /D _UNICODE ^
 | **Security** | Evaluation de securite |
 
 
+# 🚀 Activer uniquement les algorithmes forts
+
+# 🚀 Desactiver les cles host DSA et RSA faibles
+
+# 🚀 Regenerer les cles si necessaire
+
+# 🚀 ssh-keygen -t ed25519 -f /etc/ssh/ssh_host_ed25519_key
+
+# 🚀 ssh-keygen -t ecdsa -b 384 -f /etc/ssh/ssh_host_ecdsa_key
+
+# 🚀 ssh-keygen -t rsa -b 4096 -f /etc/ssh/ssh_host_rsa_key
+
 ## Algorithmes supportes et evaluation
 
 ### FAIBLE - A desactiver immediatement
@@ -95,18 +107,6 @@ cl.exe /EHsc /W4 /O2 /D UNICODE /D _UNICODE ^
 - **sk-ecdsa-sha2-nistp256@openssh.com**: ECDSA avec cle de securite materielle
 - **sk-ssh-ed25519@openssh.com**: Ed25519 avec cle de securite materielle
 
-
-# 🚀 Activer uniquement les algorithmes forts
-
-# 🚀 Desactiver les cles host DSA et RSA faibles
-
-# 🚀 Regenerer les cles si necessaire
-
-# 🚀 ssh-keygen -t ed25519 -f /etc/ssh/ssh_host_ed25519_key
-
-# 🚀 ssh-keygen -t ecdsa -b 384 -f /etc/ssh/ssh_host_ecdsa_key
-
-# 🚀 ssh-keygen -t rsa -b 4096 -f /etc/ssh/ssh_host_rsa_key
 
 ## Protocole SSH analyse
 
@@ -262,6 +262,14 @@ Outil developpe par Ayi NEDJIMI dans le cadre de la suite WinToolsSuite.
 
 Pour toute question ou suggestion, consulter la documentation de WinToolsSuite.
 
+
+- --
+
+<div align="center">
+
+**⭐ Si ce projet vous plaît, n'oubliez pas de lui donner une étoile ! ⭐**
+
+</div>
 
 - --
 
