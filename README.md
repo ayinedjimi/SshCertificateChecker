@@ -59,18 +59,6 @@ cl.exe /EHsc /W4 /O2 /D UNICODE /D _UNICODE ^
 7. Cliquer sur "Exporter CSV" pour sauvegarder les resultats
 
 
-## Colonnes du ListView
-
-| Colonne | Description |
-|---------|-------------|
-| **Host** | Hostname ou IP du serveur teste |
-| **Port** | Port SSH (generalement 22) |
-| **Key Type** | Type de cle (RSA, ECDSA, Ed25519, DSA) |
-| **Key Size** | Taille de la cle en bits |
-| **Algorithm** | Nom exact de l'algorithme SSH |
-| **Security** | Evaluation de securite |
-
-
 # 🚀 Activer uniquement les algorithmes forts
 
 # 🚀 Desactiver les cles host DSA et RSA faibles
@@ -82,6 +70,18 @@ cl.exe /EHsc /W4 /O2 /D UNICODE /D _UNICODE ^
 # 🚀 ssh-keygen -t ecdsa -b 384 -f /etc/ssh/ssh_host_ecdsa_key
 
 # 🚀 ssh-keygen -t rsa -b 4096 -f /etc/ssh/ssh_host_rsa_key
+
+## Colonnes du ListView
+
+| Colonne | Description |
+|---------|-------------|
+| **Host** | Hostname ou IP du serveur teste |
+| **Port** | Port SSH (generalement 22) |
+| **Key Type** | Type de cle (RSA, ECDSA, Ed25519, DSA) |
+| **Key Size** | Taille de la cle en bits |
+| **Algorithm** | Nom exact de l'algorithme SSH |
+| **Security** | Evaluation de securite |
+
 
 ## Algorithmes supportes et evaluation
 
@@ -262,6 +262,14 @@ Outil developpe par Ayi NEDJIMI dans le cadre de la suite WinToolsSuite.
 
 Pour toute question ou suggestion, consulter la documentation de WinToolsSuite.
 
+
+- --
+
+<div align="center">
+
+**⭐ Si ce projet vous plaît, n'oubliez pas de lui donner une étoile ! ⭐**
+
+</div>
 
 - --
 
