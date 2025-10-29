@@ -48,17 +48,6 @@ cl.exe /EHsc /W4 /O2 /D UNICODE /D _UNICODE ^
 ```
 
 
-## 🚀 Utilisation
-
-1. Lancer `SshCertificateChecker.exe`
-2. Entrer le hostname ou l'adresse IP du serveur SSH
-3. Verifier/modifier le port (22 par defaut)
-4. Cliquer sur "Verifier" pour analyser le serveur
-5. Consulter les algorithmes detectes dans le tableau
-6. Identifier les algorithmes faibles a desactiver
-7. Cliquer sur "Exporter CSV" pour sauvegarder les resultats
-
-
 # 🚀 Activer uniquement les algorithmes forts
 
 # 🚀 Desactiver les cles host DSA et RSA faibles
@@ -70,6 +59,17 @@ cl.exe /EHsc /W4 /O2 /D UNICODE /D _UNICODE ^
 # 🚀 ssh-keygen -t ecdsa -b 384 -f /etc/ssh/ssh_host_ecdsa_key
 
 # 🚀 ssh-keygen -t rsa -b 4096 -f /etc/ssh/ssh_host_rsa_key
+
+## 🚀 Utilisation
+
+1. Lancer `SshCertificateChecker.exe`
+2. Entrer le hostname ou l'adresse IP du serveur SSH
+3. Verifier/modifier le port (22 par defaut)
+4. Cliquer sur "Verifier" pour analyser le serveur
+5. Consulter les algorithmes detectes dans le tableau
+6. Identifier les algorithmes faibles a desactiver
+7. Cliquer sur "Exporter CSV" pour sauvegarder les resultats
+
 
 ## Colonnes du ListView
 
@@ -262,6 +262,14 @@ Outil developpe par Ayi NEDJIMI dans le cadre de la suite WinToolsSuite.
 
 Pour toute question ou suggestion, consulter la documentation de WinToolsSuite.
 
+
+- --
+
+<div align="center">
+
+**⭐ Si ce projet vous plaît, n'oubliez pas de lui donner une étoile ! ⭐**
+
+</div>
 
 - --
 
